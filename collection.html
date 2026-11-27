@@ -4,43 +4,50 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Отчёт за месяц — Список дел</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
-<body>
-<header>
-    <a href="index.html">Список дел</a>
-    <nav aria-label="Основное меню">
-        <a href="index.html">Доска</a>
-        <a href="catalog.html">Задачи</a>
-        <a href="detail.html">Карточка задачи</a>
-        <a href="collection.html" aria-current="page">Отчёт за месяц</a>
-        <a href="checkout.html">Новая задача</a>
-    </nav>
+<body class="page">
+<a class="button page__skip" href="#main">К содержанию</a>
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">Список дел</a>
+        <nav class="site-header__nav" aria-label="Основное меню">
+            <a class="site-header__link" href="index.html">Доска</a>
+            <a class="site-header__link" href="catalog.html">Задачи</a>
+            <a class="site-header__link" href="detail.html">Карточка задачи</a>
+            <a class="site-header__link" href="collection.html" aria-current="page">Отчёт за месяц</a>
+            <a class="site-header__link" href="checkout.html">Новая задача</a>
+        </nav>
+    </div>
 </header>
-<main id="main">
+<main class="page__main" id="main">
     <h1>Отчёт за месяц</h1>
-<table>
-    <caption>Выполненные работы за ноябрь 2026 года</caption>
+<div class="month-report">
+<table class="month-report__table">
+    <caption class="month-report__caption">Выполненные работы за ноябрь 2026 года</caption>
     <colgroup span="1"></colgroup>
     <colgroup span="3"></colgroup>
     <thead>
-        <tr><th scope="col" rowspan="2">Задача</th><th scope="colgroup" colspan="3">Расчёт</th></tr>
-        <tr><th scope="col">Часы</th><th scope="col">Ставка, ₽/ч</th><th scope="col">Сумма, ₽</th></tr>
+        <tr><th class="month-report__cell" scope="col" rowspan="2">Задача</th><th class="month-report__cell" scope="colgroup" colspan="3">Расчёт</th></tr>
+        <tr><th class="month-report__cell" scope="col">Часы</th><th class="month-report__cell" scope="col">Ставка, ₽/ч</th><th class="month-report__cell" scope="col">Сумма, ₽</th></tr>
     </thead>
     <tbody>
-        <tr><th scope="rowgroup" colspan="4">Сайт кофейни</th></tr>
-        <tr><th scope="row">Сверстать контакты</th><td>4</td><td>1 200</td><td>4 800</td></tr>
-        <tr><th scope="row">Подготовить фотографии</th><td>2</td><td>1 200</td><td>2 400</td></tr>
+        <tr><th class="month-report__cell month-report__cell--project" scope="rowgroup" colspan="4">Сайт кофейни</th></tr>
+        <tr><th class="month-report__cell month-report__cell--done" scope="row"><span class="month-report__status" aria-hidden="true"></span>Сверстать контакты</th><td class="month-report__cell">4</td><td class="month-report__cell">1 200</td><td class="month-report__cell">4 800</td></tr>
+        <tr><th class="month-report__cell month-report__cell--done" scope="row"><span class="month-report__status" aria-hidden="true"></span>Подготовить фотографии</th><td class="month-report__cell">2</td><td class="month-report__cell">1 200</td><td class="month-report__cell">2 400</td></tr>
     </tbody>
     <tbody>
-        <tr><th scope="rowgroup" colspan="4">Интернет-магазин</th></tr>
-        <tr><th scope="row">Подготовить иконки</th><td>3</td><td>1 500</td><td>4 500</td></tr>
+        <tr><th class="month-report__cell month-report__cell--project" scope="rowgroup" colspan="4">Интернет-магазин</th></tr>
+        <tr><th class="month-report__cell month-report__cell--done" scope="row"><span class="month-report__status" aria-hidden="true"></span>Подготовить иконки</th><td class="month-report__cell">3</td><td class="month-report__cell">1 500</td><td class="month-report__cell">4 500</td></tr>
     </tbody>
     <tfoot>
-        <tr><th scope="row">Итого</th><td>9</td><td>—</td><td>11 700</td></tr>
+        <tr><th class="month-report__cell" scope="row">Итого</th><td class="month-report__cell">9</td><td class="month-report__cell">—</td><td class="month-report__cell">11 700</td></tr>
     </tfoot>
 </table>
+</div>
 </main>
-<footer>
+<a class="button button--floating" href="checkout.html">Новая задача</a>
+<footer class="page__footer">
     <p>Список дел — трекер задач для фрилансеров</p>
 </footer>
 </body>

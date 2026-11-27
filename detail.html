@@ -4,21 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Карточка задачи — Список дел</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
-<body>
-<header>
-    <a href="index.html">Список дел</a>
-    <nav aria-label="Основное меню">
-        <a href="index.html">Доска</a>
-        <a href="catalog.html">Задачи</a>
-        <a href="detail.html" aria-current="page">Карточка задачи</a>
-        <a href="collection.html">Отчёт за месяц</a>
-        <a href="checkout.html">Новая задача</a>
-    </nav>
+<body class="page">
+<a class="button page__skip" href="#main">К содержанию</a>
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">Список дел</a>
+        <nav class="site-header__nav" aria-label="Основное меню">
+            <a class="site-header__link" href="index.html">Доска</a>
+            <a class="site-header__link" href="catalog.html">Задачи</a>
+            <a class="site-header__link" href="detail.html" aria-current="page">Карточка задачи</a>
+            <a class="site-header__link" href="collection.html">Отчёт за месяц</a>
+            <a class="site-header__link" href="checkout.html">Новая задача</a>
+        </nav>
+    </div>
 </header>
-<main id="main">
+<main class="page__main" id="main">
     <h1>Карточка задачи</h1>
-<article>
+<article class="task-detail">
     <h2>Обновить страницу меню</h2>
     <p>Перенести актуальные позиции на сайт кофейни. Сгруппировать напитки и десерты, проверить цены и подготовить страницу к согласованию.</p>
     <dl>
@@ -27,8 +31,8 @@
         <dt>Дедлайн</dt><dd><time datetime="2026-11-28">28 ноября 2026</time></dd>
         <dt>Приоритет</dt><dd>4 из 5</dd>
     </dl>
-    <figure>
-        <img src="assets/menu-plan.png" width="720" height="320"
+    <figure class="task-detail__figure">
+        <img class="task-detail__image" src="assets/menu-plan.png" width="720" height="320"
              alt="Эскиз меню: заголовок, блок напитков слева и блок десертов справа">
         <figcaption>Эскиз новой страницы меню</figcaption>
     </figure>
@@ -38,7 +42,8 @@
     <ul><li>Сверить цены с заказчиком</li><li>Проверить отображение на телефоне</li></ul>
 </aside>
 </main>
-<footer>
+<a class="button button--floating" href="checkout.html">Новая задача</a>
+<footer class="page__footer">
     <p>Список дел — трекер задач для фрилансеров</p>
 </footer>
 </body>

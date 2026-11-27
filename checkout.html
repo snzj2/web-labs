@@ -4,42 +4,47 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Новая задача — Список дел</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
-<body>
-<header>
-    <a href="index.html">Список дел</a>
-    <nav aria-label="Основное меню">
-        <a href="index.html">Доска</a>
-        <a href="catalog.html">Задачи</a>
-        <a href="detail.html">Карточка задачи</a>
-        <a href="collection.html">Отчёт за месяц</a>
-        <a href="checkout.html" aria-current="page">Новая задача</a>
-    </nav>
+<body class="page">
+<a class="button page__skip" href="#main">К содержанию</a>
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">Список дел</a>
+        <nav class="site-header__nav" aria-label="Основное меню">
+            <a class="site-header__link" href="index.html">Доска</a>
+            <a class="site-header__link" href="catalog.html">Задачи</a>
+            <a class="site-header__link" href="detail.html">Карточка задачи</a>
+            <a class="site-header__link" href="collection.html">Отчёт за месяц</a>
+            <a class="site-header__link" href="checkout.html" aria-current="page">Новая задача</a>
+        </nav>
+    </div>
 </header>
-<main id="main">
+<main class="page__main" id="main">
     <h1>Новая задача</h1>
 <p>Учебная форма проверяет поля в браузере. Данные не сохраняются.</p>
-<form action="index.html" method="get">
-    <p><label for="title">Название задачи</label>
-       <input id="title" name="title" type="text" required minlength="3" maxlength="80"></p>
-    <p><label for="project">Проект</label>
-       <select id="project" name="project" required>
+<form class="task-form" action="index.html" method="get">
+    <p class="task-form__field"><label class="task-form__label" for="title">Название задачи</label>
+       <input class="task-form__control" id="title" name="title" type="text" required minlength="3" maxlength="80"></p>
+    <p class="task-form__field"><label class="task-form__label" for="project">Проект</label>
+       <select class="task-form__control" id="project" name="project" required>
            <option value="">Выбери проект</option>
            <option value="coffee">Сайт кофейни</option>
            <option value="store">Интернет-магазин</option>
        </select></p>
-    <p><label for="deadline">Дедлайн</label>
-       <input id="deadline" name="deadline" type="date" required></p>
-    <p><label for="priority">Приоритет от 1 до 5</label>
-       <input id="priority" name="priority" type="range" min="1" max="5" value="3"></p>
-    <p><label for="description">Описание</label>
-       <textarea id="description" name="description" rows="5" required maxlength="500"></textarea></p>
-    <p><input id="urgent" name="urgent" type="checkbox" value="yes">
-       <label for="urgent">Срочная задача</label></p>
-    <button type="submit">Проверить и отправить</button>
+    <p class="task-form__field"><label class="task-form__label" for="deadline">Дедлайн</label>
+       <input class="task-form__control" id="deadline" name="deadline" type="date" required></p>
+    <p class="task-form__field"><label class="task-form__label" for="priority">Приоритет от 1 до 5</label>
+       <input class="task-form__control" id="priority" name="priority" type="range" min="1" max="5" value="3"></p>
+    <p class="task-form__field"><label class="task-form__label" for="description">Описание</label>
+       <textarea class="task-form__control" id="description" name="description" rows="5" required maxlength="500"></textarea></p>
+    <p class="task-form__field"><input id="urgent" name="urgent" type="checkbox" value="yes">
+       <label class="task-form__label task-form__label--inline" for="urgent">Срочная задача</label></p>
+    <button class="button" type="submit">Проверить и отправить</button>
 </form>
 </main>
-<footer>
+<a class="button button--floating" href="checkout.html">Новая задача</a>
+<footer class="page__footer">
     <p>Список дел — трекер задач для фрилансеров</p>
 </footer>
 </body>

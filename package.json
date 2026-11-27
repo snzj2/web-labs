@@ -1,0 +1,10 @@
+{
+  "name": "freelance-task-tracker",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map scss/main.scss css/main.css"
+  },
+  "devDependencies": {
+    "sass": "1.89.2"
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Доска — Список дел</title>
+</head>
+<body>
+<header>
+    <a href="index.html">Список дел</a>
+    <nav aria-label="Основное меню">
+        <a href="index.html" aria-current="page">Доска</a>
+        <a href="catalog.html">Задачи</a>
+        <a href="detail.html">Карточка задачи</a>
+        <a href="collection.html">Отчёт за месяц</a>
+        <a href="checkout.html">Новая задача</a>
+    </nav>
+</header>
+<main id="main">
+    <h1>Доска</h1>
+<p>Ведите проекты, следите за сроками и считайте оплату за выполненную работу.</p>
+<p><a href="checkout.html">Создать задачу</a></p>
+<div class="board" aria-label="Статусы задач">
+    <section class="board__column">
+        <h2>Запланировано</h2>
+        <article>
+            <h3>Собрать референсы</h3>
+            <p>Сайт кофейни</p>
+            <p class="task-card__meta"><span class="task-card__avatar" title="Анна Морозова" aria-label="Анна Морозова" role="img">АМ</span>
+                <time datetime="2026-11-30">30 ноября</time></p>
+        </article>
+    </section>
+    <section class="board__column">
+        <h2>В работе</h2>
+        <article>
+            <h3><a href="detail.html">Обновить страницу меню</a></h3>
+            <p>Сайт кофейни</p>
+            <p class="task-card__meta"><span class="task-card__avatar" title="Руслан Б." aria-label="Руслан Б." role="img">РБ</span>
+                <time datetime="2026-11-28">28 ноября</time></p>
+        </article>
+    </section>
+    <section class="board__column">
+        <h2>Готово</h2>
+        <article>
+            <h3>Подготовить иконки</h3>
+            <p>Интернет-магазин</p>
+            <p class="task-card__meta"><span class="task-card__avatar" title="Игорь Ким" aria-label="Игорь Ким" role="img">ИК</span>
+                <time datetime="2026-11-25">25 ноября</time></p>
+        </article>
+    </section>
+</div>
+</main>
+<footer>
+    <p>Список дел — трекер задач для фрилансеров</p>
+</footer>
+</body>
+</html>

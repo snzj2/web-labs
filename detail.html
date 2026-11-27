@@ -6,7 +6,7 @@
     <title>Карточка задачи — Список дел</title>
     <link rel="stylesheet" href="css/main.css">
 </head>
-<body class="page">
+<body class="page page--with-sidebar">
 <a class="button page__skip" href="#main">К содержанию</a>
 <header class="site-header">
     <div class="site-header__inner">
@@ -20,28 +20,28 @@
         </nav>
     </div>
 </header>
-<main class="page__main" id="main">
+<main class="page__main" id="main" tabindex="-1">
     <h1>Карточка задачи</h1>
-<article class="task-detail">
-    <h2>Обновить страницу меню</h2>
-    <p>Перенести актуальные позиции на сайт кофейни. Сгруппировать напитки и десерты, проверить цены и подготовить страницу к согласованию.</p>
-    <dl>
-        <dt>Проект</dt><dd>Сайт кофейни</dd>
-        <dt>Статус</dt><dd>В работе</dd>
-        <dt>Дедлайн</dt><dd><time datetime="2026-11-28">28 ноября 2026</time></dd>
-        <dt>Приоритет</dt><dd>4 из 5</dd>
-    </dl>
-    <figure class="task-detail__figure">
-        <img class="task-detail__image" src="assets/menu-plan.png" width="720" height="320"
-             alt="Эскиз меню: заголовок, блок напитков слева и блок десертов справа">
-        <figcaption>Эскиз новой страницы меню</figcaption>
-    </figure>
-</article>
-<aside>
-    <h2>Проверка перед сдачей</h2>
+    <article class="task-detail">
+        <h2>Обновить страницу меню</h2>
+        <p>Перенести актуальные позиции на сайт кофейни. Сгруппировать напитки и десерты, проверить цены и подготовить страницу к согласованию.</p>
+        <dl>
+            <dt>Проект</dt><dd>Сайт кофейни</dd>
+            <dt>Статус</dt><dd>В работе</dd>
+            <dt>Дедлайн</dt><dd><time datetime="2026-11-28">28 ноября 2026</time></dd>
+            <dt>Приоритет</dt><dd>4 из 5</dd>
+        </dl>
+        <figure class="task-detail__figure">
+            <img class="task-detail__image" src="assets/menu-plan.png" width="720" height="320"
+                 alt="Эскиз меню: заголовок, блок напитков слева и блок десертов справа">
+            <figcaption>Эскиз новой страницы меню</figcaption>
+        </figure>
+    </article>
+</main>
+<aside class="page__sidebar" aria-labelledby="check-title">
+    <h2 id="check-title">Проверка перед сдачей</h2>
     <ul><li>Сверить цены с заказчиком</li><li>Проверить отображение на телефоне</li></ul>
 </aside>
-</main>
 <a class="button button--floating" href="checkout.html">Новая задача</a>
 <footer class="page__footer">
     <p>Список дел — трекер задач для фрилансеров</p>

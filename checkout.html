@@ -20,28 +20,28 @@
         </nav>
     </div>
 </header>
-<main class="page__main" id="main">
+<main class="page__main" id="main" tabindex="-1">
     <h1>Новая задача</h1>
-<p>Учебная форма проверяет поля в браузере. Данные не сохраняются.</p>
-<form class="task-form" action="index.html" method="get">
-    <p class="task-form__field"><label class="task-form__label" for="title">Название задачи</label>
-       <input class="task-form__control" id="title" name="title" type="text" required minlength="3" maxlength="80"></p>
-    <p class="task-form__field"><label class="task-form__label" for="project">Проект</label>
-       <select class="task-form__control" id="project" name="project" required>
-           <option value="">Выбери проект</option>
-           <option value="coffee">Сайт кофейни</option>
-           <option value="store">Интернет-магазин</option>
-       </select></p>
-    <p class="task-form__field"><label class="task-form__label" for="deadline">Дедлайн</label>
-       <input class="task-form__control" id="deadline" name="deadline" type="date" required></p>
-    <p class="task-form__field"><label class="task-form__label" for="priority">Приоритет от 1 до 5</label>
-       <input class="task-form__control" id="priority" name="priority" type="range" min="1" max="5" value="3"></p>
-    <p class="task-form__field"><label class="task-form__label" for="description">Описание</label>
-       <textarea class="task-form__control" id="description" name="description" rows="5" required maxlength="500"></textarea></p>
-    <p class="task-form__field"><input id="urgent" name="urgent" type="checkbox" value="yes">
-       <label class="task-form__label task-form__label--inline" for="urgent">Срочная задача</label></p>
-    <button class="button" type="submit">Проверить и отправить</button>
-</form>
+    <p>Учебная форма проверяет поля в браузере. Данные не сохраняются.</p>
+    <form class="task-form" action="index.html" method="get">
+        <p class="task-form__field"><label class="task-form__label" for="title">Название задачи</label>
+           <input class="task-form__control" id="title" name="title" type="text" required minlength="3" maxlength="80"></p>
+        <p class="task-form__field"><label class="task-form__label" for="project">Проект</label>
+           <select class="task-form__control" id="project" name="project" required>
+               <option value="">Выбери проект</option>
+               <option value="coffee">Сайт кофейни</option>
+               <option value="store">Интернет-магазин</option>
+           </select></p>
+        <p class="task-form__field"><label class="task-form__label" for="deadline">Дедлайн</label>
+           <input class="task-form__control" id="deadline" name="deadline" type="date" required></p>
+        <p class="task-form__field"><label class="task-form__label" for="priority">Приоритет от 1 до 5</label>
+           <input class="task-form__control" id="priority" name="priority" type="range" min="1" max="5" value="3"></p>
+        <p class="task-form__field"><label class="task-form__label" for="description">Описание</label>
+           <textarea class="task-form__control" id="description" name="description" rows="5" required maxlength="500"></textarea></p>
+        <p class="task-form__field task-form__field--check"><input id="urgent" name="urgent" type="checkbox" value="yes">
+           <label class="task-form__label task-form__label--inline" for="urgent">Срочная задача</label></p>
+        <button class="button task-form__submit" type="submit">Проверить и отправить</button>
+    </form>
 </main>
 <a class="button button--floating" href="checkout.html">Новая задача</a>
 <footer class="page__footer">

@@ -1,4 +1,5 @@
 @use "variables" as v;
+@use "layout";
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -173,3 +174,5 @@ body { margin: 0; padding: 0; }
         &:hover { border-color: v.$accent; }
     }
 }
+
+@include layout.adaptive;

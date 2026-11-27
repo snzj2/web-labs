@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Отчёт за месяц — Список дел</title>
+</head>
+<body>
+<header>
+    <a href="index.html">Список дел</a>
+    <nav aria-label="Основное меню">
+        <a href="index.html">Доска</a>
+        <a href="catalog.html">Задачи</a>
+        <a href="detail.html">Карточка задачи</a>
+        <a href="collection.html" aria-current="page">Отчёт за месяц</a>
+        <a href="checkout.html">Новая задача</a>
+    </nav>
+</header>
+<main id="main">
+    <h1>Отчёт за месяц</h1>
+<table>
+    <caption>Выполненные работы за ноябрь 2026 года</caption>
+    <colgroup span="1"></colgroup>
+    <colgroup span="3"></colgroup>
+    <thead>
+        <tr><th scope="col" rowspan="2">Задача</th><th scope="colgroup" colspan="3">Расчёт</th></tr>
+        <tr><th scope="col">Часы</th><th scope="col">Ставка, ₽/ч</th><th scope="col">Сумма, ₽</th></tr>
+    </thead>
+    <tbody>
+        <tr><th scope="rowgroup" colspan="4">Сайт кофейни</th></tr>
+        <tr><th scope="row">Сверстать контакты</th><td>4</td><td>1 200</td><td>4 800</td></tr>
+        <tr><th scope="row">Подготовить фотографии</th><td>2</td><td>1 200</td><td>2 400</td></tr>
+    </tbody>
+    <tbody>
+        <tr><th scope="rowgroup" colspan="4">Интернет-магазин</th></tr>
+        <tr><th scope="row">Подготовить иконки</th><td>3</td><td>1 500</td><td>4 500</td></tr>
+    </tbody>
+    <tfoot>
+        <tr><th scope="row">Итого</th><td>9</td><td>—</td><td>11 700</td></tr>
+    </tfoot>
+</table>
+</main>
+<footer>
+    <p>Список дел — трекер задач для фрилансеров</p>
+</footer>
+</body>
+</html>

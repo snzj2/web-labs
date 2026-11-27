@@ -4,45 +4,49 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Доска — Список дел</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
-<body>
-<header>
-    <a href="index.html">Список дел</a>
-    <nav aria-label="Основное меню">
-        <a href="index.html" aria-current="page">Доска</a>
-        <a href="catalog.html">Задачи</a>
-        <a href="detail.html">Карточка задачи</a>
-        <a href="collection.html">Отчёт за месяц</a>
-        <a href="checkout.html">Новая задача</a>
-    </nav>
+<body class="page">
+<a class="button page__skip" href="#main">К содержанию</a>
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">Список дел</a>
+        <nav class="site-header__nav" aria-label="Основное меню">
+            <a class="site-header__link" href="index.html" aria-current="page">Доска</a>
+            <a class="site-header__link" href="catalog.html">Задачи</a>
+            <a class="site-header__link" href="detail.html">Карточка задачи</a>
+            <a class="site-header__link" href="collection.html">Отчёт за месяц</a>
+            <a class="site-header__link" href="checkout.html">Новая задача</a>
+        </nav>
+    </div>
 </header>
-<main id="main">
+<main class="page__main" id="main">
     <h1>Доска</h1>
 <p>Ведите проекты, следите за сроками и считайте оплату за выполненную работу.</p>
-<p><a href="checkout.html">Создать задачу</a></p>
+<p><a class="button" href="checkout.html">Создать задачу</a></p>
 <div class="board" role="group" aria-label="Статусы задач">
     <section class="board__column">
-        <h2>Запланировано</h2>
-        <article>
-            <h3>Собрать референсы</h3>
+        <h2 class="board__heading">Запланировано</h2>
+        <article class="task-card">
+            <h3 class="task-card__heading">Собрать референсы</h3>
             <p>Сайт кофейни</p>
             <p class="task-card__meta"><span class="task-card__avatar" title="Анна Морозова" aria-label="Анна Морозова" role="img">АМ</span>
                 <time datetime="2026-11-30">30 ноября</time></p>
         </article>
     </section>
     <section class="board__column">
-        <h2>В работе</h2>
-        <article>
-            <h3><a href="detail.html">Обновить страницу меню</a></h3>
+        <h2 class="board__heading">В работе</h2>
+        <article class="task-card">
+            <h3 class="task-card__heading"><a class="task-card__link" href="detail.html">Обновить страницу меню</a></h3>
             <p>Сайт кофейни</p>
             <p class="task-card__meta"><span class="task-card__avatar" title="Руслан Б." aria-label="Руслан Б." role="img">РБ</span>
                 <time datetime="2026-11-28">28 ноября</time></p>
         </article>
     </section>
     <section class="board__column">
-        <h2>Готово</h2>
-        <article>
-            <h3>Подготовить иконки</h3>
+        <h2 class="board__heading">Готово</h2>
+        <article class="task-card">
+            <h3 class="task-card__heading">Подготовить иконки</h3>
             <p>Интернет-магазин</p>
             <p class="task-card__meta"><span class="task-card__avatar" title="Игорь Ким" aria-label="Игорь Ким" role="img">ИК</span>
                 <time datetime="2026-11-25">25 ноября</time></p>
@@ -50,7 +54,8 @@
     </section>
 </div>
 </main>
-<footer>
+<a class="button button--floating" href="checkout.html">Новая задача</a>
+<footer class="page__footer">
     <p>Список дел — трекер задач для фрилансеров</p>
 </footer>
 </body>

@@ -1,0 +1,175 @@
+@use "variables" as v;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body { margin: 0; padding: 0; }
+
+.page {
+    background: v.$background;
+    color: v.$text;
+    font: 1rem/1.55 v.$font;
+
+    &__main {
+        max-width: 68rem;
+        margin: 0 auto;
+        padding: v.$gap;
+        padding-bottom: 4.5rem;
+    }
+
+    &__footer {
+        padding: v.$gap;
+        text-align: center;
+        color: v.$muted;
+        border-top: 1px solid v.$line;
+    }
+
+    &__skip {
+        position: absolute;
+        top: 0.5rem;
+        left: 0.5rem;
+        transform: translateY(-200%);
+        z-index: 3;
+
+        &:focus { transform: none; }
+    }
+}
+
+.page :focus-visible {
+    outline: 3px solid #a64115;
+    outline-offset: 3px;
+}
+
+.site-header {
+    padding: v.$gap;
+    border-bottom: 1px solid v.$line;
+    background: v.$paper;
+
+    &__inner { max-width: 66rem; margin: 0 auto; }
+    &__logo { color: v.$text; font-size: 1.3rem; font-weight: 750; }
+    &__nav { margin-top: 0.5rem; }
+    &__link {
+        display: inline-block;
+        margin-right: 0.35rem;
+        padding: 0.4rem 0.65rem;
+        border-radius: 0.45rem;
+        color: v.$accent;
+        transition: background-color 160ms;
+
+        &:hover, &[aria-current="page"] { background: #e0eee7; }
+    }
+}
+
+.button {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    background: v.$accent;
+    color: v.$paper;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 160ms;
+
+    &:hover { background: #183f33; }
+
+    &--floating {
+        position: fixed;
+        right: 1rem;
+        bottom: 1rem;
+        z-index: 2;
+        box-shadow: 0 2px 12px #21352e40;
+    }
+}
+
+.board {
+    &__column {
+        margin-bottom: v.$gap;
+        padding: v.$gap;
+        background: #e9f0eb;
+        border: 1px solid v.$line;
+        border-radius: 0.7rem;
+    }
+
+    &__heading { margin: 0 0 0.6rem; font-size: 1rem; }
+}
+
+.task-card {
+    padding: v.$gap;
+    margin-bottom: v.$gap;
+    background: v.$paper;
+    border: 1px solid v.$line;
+    border-radius: 0.65rem;
+
+    &__heading { margin: 0; font-size: 1.1rem; }
+    &__link { color: v.$accent; }
+    &__link:hover { color: #183f33; }
+    &__meta { color: v.$muted; margin-bottom: 0; }
+    &__avatar {
+        display: inline-block;
+        width: 2rem;
+        line-height: 2rem;
+        margin-right: 0.5rem;
+        text-align: center;
+        background: #e0eee7;
+        border-radius: 50%;
+    }
+}
+
+.task-detail {
+    padding: v.$gap;
+    background: v.$paper;
+    border: 1px solid v.$line;
+    border-radius: 0.65rem;
+
+    &__figure { margin: v.$gap 0 0; }
+    &__image { display: block; max-width: 100%; height: auto; }
+}
+
+.month-report {
+    overflow-x: auto;
+
+    &__table { width: 100%; border-collapse: collapse; background: v.$paper; }
+    &__caption { text-align: left; margin-bottom: 0.5rem; }
+    &__cell {
+        border: 1px solid v.$line;
+        padding: 0.6rem;
+        text-align: left;
+
+        &--project { background: #e9f0eb; }
+        &--done { position: relative; padding-left: 1.55rem; }
+    }
+    &__status {
+        position: absolute;
+        top: 50%;
+        left: 0.6rem;
+        width: 0.52rem;
+        height: 0.52rem;
+        background: #28713e;
+        border-radius: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+.task-form {
+    max-width: 38rem;
+    padding: v.$gap;
+    background: v.$paper;
+    border: 1px solid v.$line;
+    border-radius: 0.65rem;
+
+    &__field { margin: 0 0 v.$gap; }
+    &__label { display: block; font-weight: 600; }
+    &__label--inline { display: inline; }
+    &__control {
+        width: 100%;
+        border: 1px solid #779487;
+        border-radius: 0.35rem;
+        padding: 0.45rem;
+        font: inherit;
+        color: v.$text;
+        transition: border-color 160ms;
+
+        &:hover { border-color: v.$accent; }
+    }
+}

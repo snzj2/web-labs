@@ -73,7 +73,15 @@ body { margin: 0; padding: 0; }
     transition: background-color 160ms;
 
     &:hover { background: #183f33; }
+    &--danger {
+    background: transparent;
+    color: #b91c1c;
+    border-color: #b91c1c;
 
+    &:hover {
+        background: #fee2e2;
+    }
+}
     &--floating {
         position: fixed;
         right: 1rem;
@@ -113,7 +121,14 @@ body { margin: 0; padding: 0; }
     &__link { color: v.$accent; }
     &__link:hover { color: #183f33; }
     &__meta { color: v.$muted; margin-bottom: 0; }
-
+    &__actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+}
     &__avatar {
         display: inline-block;
         width: 2rem;

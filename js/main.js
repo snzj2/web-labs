@@ -46,14 +46,43 @@ class Task {
         const price = document.createElement("p");
         price.className = "task-card__price";
         price.textContent = this.getFormattedPrice();
+        const startButton = document.createElement("button");
+        startButton.className = "button";
+        startButton.textContent = "Взять в работу";
+        startButton.dataset.action = "start";
 
-        card.append(project, title, status, hours, price);
+        const finishButton = document.createElement("button");
+        finishButton.className = "button";
+        finishButton.textContent = "Завершить";
+        finishButton.dataset.action = "finish";
+
+        const deleteButton = document.createElement("button");
+        deleteButton.className = "button";
+        deleteButton.textContent = "Удалить";
+        deleteButton.dataset.action = "delete";
+
+        const actions = document.createElement("div");
+        actions.className = "task-card__actions";
+
+        deleteButton.classList.add("button--danger");
+
+        if (this.status === "новая") {
+            actions.append(startButton);
+        }
+
+        if (this.status === "в работе") {
+            actions.append(finishButton);
+        }
+
+        actions.append(deleteButton);
+
+        card.append(project, title, status, hours, price, actions);
 
         return card;
     }
 }
 
-const tasks = [
+let tasks = [
     new Task(1, "Разработка сайта", "Магазин", "завершена", 5, 1000, false, ["разработка"]),
     new Task(2, "Создание макета", "Магазин", "завершена", 3, 800, false, ["дизайн"]),
     new Task(3, "Верстка главной", "Магазин", "в работе", 4, 900, true, ["вёрстка"]),
@@ -72,8 +101,16 @@ const tasks = [
     new Task(14, "Настройка профиля", "Трекер", "в работе", 4, 1000, true, ["разработка"]),
     new Task(15, "Разработка поиска", "Трекер", "новая", 0, 900, false, ["разработка"])
 ];
+const savedTasks = localStorage.getItem("tasks");
+
+if (savedTasks !== null) {
+    tasks = JSON.parse(savedTasks).map(data =>
+        Object.assign(new Task(), data)
+    );
+}
 
 function renderTasks(container, tasks) {
+    container.replaceChildren();
     tasks.forEach(task => container.append(task.render()));
 }
 
@@ -83,9 +120,77 @@ function calculateEarnings(tasks) {
         .reduce((sum, task) => sum + task.hours_spent * task.hourly_rate, 0);
 }
 
+function saveTasks(tasks) {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
 const container = document.querySelector(".task-list");
 
 if (container) {
     renderTasks(container, tasks);
     console.log("Итоговый заработок:", calculateEarnings(tasks), "руб.");
+    container.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-action]");
+
+        if (!button) return;
+
+        const card = button.closest(".task-card");
+        const id = Number(card.dataset.id);
+
+        const task = tasks.find(task => task.id === id);
+
+        if (!task) return;
+
+        const action = button.dataset.action;
+
+        if (action === "start") {
+            task.status = "в работе";
+        } else if (action === "finish") {
+            task.status = "завершена";
+        } else if (action === "delete") {
+            const index = tasks.indexOf(task);
+            tasks.splice(index, 1);
+        }
+
+        saveTasks(tasks);
+        renderTasks(container, tasks);
+    });
+}
+
+const form = document.querySelector(".task-form");
+
+if (form) {
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const name = form.elements["title"].value;
+        const project = form.elements["project"].selectedOptions[0].text;
+        const deadline = form.elements["deadline"].value;
+        const description = form.elements["description"].value;
+        const priority = Number(form.elements["priority"].value);
+        const urgent = form.elements["urgent"].checked;
+
+        const task = new Task(
+            Date.now(),
+            name,
+            project,
+            "новая",
+            0,
+            0,
+            urgent,
+            []
+        );
+
+        task.deadline = deadline;
+        task.description = description;
+        task.priority = priority;
+
+        tasks.push(task);
+        saveTasks(tasks);
+
+        console.log(task);
+        console.log(tasks);
+
+        form.reset();
+    });
 }

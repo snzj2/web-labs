@@ -105,6 +105,11 @@ body {
 }
 
 .task-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.75rem;
   padding: 1rem;
   margin-bottom: 1rem;
   background: #fff;
@@ -133,6 +138,43 @@ body {
   text-align: center;
   background: #e0eee7;
   border-radius: 50%;
+}
+.task-card__project {
+  color: #435a51;
+  font-size: 0.85rem;
+  margin: 0;
+}
+.task-card__title {
+  font-size: 1.1rem;
+  margin: 0;
+}
+.task-card__status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  background: #e2e8f0;
+  font-size: 0.85rem;
+}
+.task-card__status--completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+.task-card__status--progress {
+  background: #fef3c7;
+  color: #a16207;
+}
+.task-card__hours {
+  font-size: 0.9rem;
+  color: #435a51;
+  margin: 0;
+}
+.task-card__price {
+  width: 100%;
+  border-top: 1px solid #cbd8d0;
+  padding-top: 0.75rem;
+  margin: auto 0 0;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #245b49;
 }
 
 .task-detail {

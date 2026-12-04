@@ -1,0 +1,184 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Разработка сайта",
+      "project": "Магазин",
+      "status": "завершена",
+      "hours_spent": 5,
+      "hourly_rate": 1000,
+      "urgent": false,
+      "tags": [
+        "разработка"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Создание макета",
+      "project": "Магазин",
+      "status": "завершена",
+      "hours_spent": 3,
+      "hourly_rate": 800,
+      "urgent": false,
+      "tags": [
+        "дизайн"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Верстка главной",
+      "project": "Магазин",
+      "status": "в работе",
+      "hours_spent": 4,
+      "hourly_rate": 900,
+      "urgent": true,
+      "tags": [
+        "вёрстка"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Настройка сервера",
+      "project": "Магазин",
+      "status": "новая",
+      "hours_spent": 0,
+      "hourly_rate": 1200,
+      "urgent": true,
+      "tags": [
+        "сервер"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Разработка меню",
+      "project": "Магазин",
+      "status": "завершена",
+      "hours_spent": 2,
+      "hourly_rate": 700,
+      "urgent": false,
+      "tags": [
+        "разработка"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Создание логотипа",
+      "project": "Портфолио",
+      "status": "завершена",
+      "hours_spent": 3,
+      "hourly_rate": 600,
+      "urgent": false,
+      "tags": [
+        "дизайн"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Верстка каталога",
+      "project": "Портфолио",
+      "status": "в работе",
+      "hours_spent": 5,
+      "hourly_rate": 900,
+      "urgent": false,
+      "tags": [
+        "вёрстка"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Адаптация сайта",
+      "project": "Портфолио",
+      "status": "новая",
+      "hours_spent": 0,
+      "hourly_rate": 1000,
+      "urgent": false,
+      "tags": [
+        "адаптация"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Тестирование",
+      "project": "Портфолио",
+      "status": "завершена",
+      "hours_spent": 4,
+      "hourly_rate": 800,
+      "urgent": false,
+      "tags": [
+        "тестирование"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Исправление ошибок",
+      "project": "Портфолио",
+      "status": "в работе",
+      "hours_spent": 2,
+      "hourly_rate": 700,
+      "urgent": true,
+      "tags": [
+        "исправления"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Создание базы данных",
+      "project": "Трекер",
+      "status": "завершена",
+      "hours_spent": 6,
+      "hourly_rate": 1200,
+      "urgent": false,
+      "tags": [
+        "база данных"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Разработка карточек",
+      "project": "Трекер",
+      "status": "в работе",
+      "hours_spent": 3,
+      "hourly_rate": 900,
+      "urgent": false,
+      "tags": [
+        "разработка"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Добавление фильтров",
+      "project": "Трекер",
+      "status": "новая",
+      "hours_spent": 0,
+      "hourly_rate": 800,
+      "urgent": false,
+      "tags": [
+        "разработка"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Настройка профиля",
+      "project": "Трекер",
+      "status": "в работе",
+      "hours_spent": 4,
+      "hourly_rate": 1000,
+      "urgent": true,
+      "tags": [
+        "разработка"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Разработка поиска",
+      "project": "Трекер",
+      "status": "новая",
+      "hours_spent": 0,
+      "hourly_rate": 900,
+      "urgent": false,
+      "tags": [
+        "разработка"
+      ]
+    }
+  ]
+}

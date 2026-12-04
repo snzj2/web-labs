@@ -84,6 +84,14 @@ body {
 .button:hover {
   background: #183f33;
 }
+.button--danger {
+  background: transparent;
+  color: #b91c1c;
+  border-color: #b91c1c;
+}
+.button--danger:hover {
+  background: #fee2e2;
+}
 .button--floating {
   position: fixed;
   right: 1rem;
@@ -129,6 +137,14 @@ body {
 .task-card__meta {
   color: #435a51;
   margin-bottom: 0;
+}
+.task-card__actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
 }
 .task-card__avatar {
   display: inline-block;

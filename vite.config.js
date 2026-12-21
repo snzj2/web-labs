@@ -1,12 +1,3 @@
-import { resolve } from "node:path";
-import { defineConfig } from "vite";
-
-export default defineConfig({
-    build: {
-        rolldownOptions: {
-            input: ["index", "catalog", "checkout", "detail", "collection"].map(
-                page => resolve(import.meta.dirname, `${page}.html`)
-            )
-        }
-    }
-});
+import { defineConfig } from 'vite';
+import vue from '@vitejs/plugin-vue';
+export default defineConfig({ plugins: [vue()] });

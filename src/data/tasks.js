@@ -1,5 +1,3 @@
-import menuPlan from '../../assets/menu-plan.png';
-import data from '../../db.json';
 
 export const statuses = ['новая', 'в работе', 'завершена'];
 export const projects = ['Магазин', 'Портфолио', 'Трекер', 'Сайт кофейни', 'Интернет-магазин'];
@@ -24,16 +22,6 @@ export function normalizeTask(task) {
         tags: task.tags ?? [],
         comments: task.comments ?? []
     };
-}
-export function initialTasks() {
-    // Дополняем 15 записей ЛР6 учебными дедлайнами, приоритетами и описаниями.
-    return data.tasks.map((task, i) => normalizeTask({
-        ...task,
-        imageUrl: task.id === '5' ? menuPlan : '',
-        deadline: task.deadline ?? ('2026-12-' + String(15 + i).padStart(2, '0')),
-        priority: task.priority ?? (i % 5 + 1),
-        description: task.description ?? ('Выполнить работу «' + task.name + '» по проекту «' + task.project + '».')
-    }));
 }
 export function earnings(tasks) {
     return tasks.filter(t => t.status === 'завершена')

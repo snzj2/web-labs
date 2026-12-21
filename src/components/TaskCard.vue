@@ -2,7 +2,7 @@
 import BaseButton from './BaseButton.vue';
 import BaseBadge from './BaseBadge.vue';
 import { money } from '../data/tasks.js';
-const emit = defineEmits(['change-status', 'delete-task', 'open-task']);
+const emit = defineEmits(['change-status', 'delete-task']);
 defineProps({
     id: { type: String, required: true },
     title: { type: String, required: true },
@@ -30,7 +30,7 @@ defineProps({
         <p class="task-card__price">{{ money(hoursSpent * hourlyRate) }}</p>
         <div class="task-card__actions">
             <BaseButton v-if="status !== 'завершена'" @click.stop="emit('change-status', id)">{{ status === 'новая' ? 'Взять в работу' : 'Завершить' }}</BaseButton>
-            <BaseButton variant="quiet" @click.stop="emit('open-task', id)">Подробнее</BaseButton>
+            <RouterLink class="button button--quiet" :to="{ name: 'detail', params: { id } }">Подробнее</RouterLink>
             <BaseButton variant="danger" @click.stop="emit('delete-task', id)">Удалить</BaseButton>
         </div>
         <slot />

@@ -244,3 +244,18 @@ body { margin: 0; padding: 0; }
 }
 
 @include layout.adaptive;
+
+/* Сохраняем зелёную тему и БЭМ предыдущих работ. */
+#app { min-height: 100vh; display: flex; flex-direction: column; }
+.page__main { width: 100%; }
+.header-count { float: right; color: v.$muted; font-size: .9rem; }
+.badge-row { display: flex; flex-wrap: wrap; gap: .35rem; }
+.task-card { min-width: 0; overflow-wrap: anywhere; }
+.task-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .85rem; }
+.task-list .task-card { margin: 0; height: auto; }
+.board .task-list { display: grid; grid-template-columns: 1fr; }
+.board__column { min-width: 0; }
+.board .task-card__price { font-size: 1rem; }
+.task-card__actions .button { font-size: .85rem; padding: .45rem .65rem; }
+.task-card__image { width: 100%; max-height: 7rem; object-fit: contain; border-radius: .4rem; border: 1px solid v.$line; }
+body.page { display: block; }

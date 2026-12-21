@@ -259,3 +259,18 @@ body { margin: 0; padding: 0; }
 .task-card__actions .button { font-size: .85rem; padding: .45rem .65rem; }
 .task-card__image { width: 100%; max-height: 7rem; object-fit: contain; border-radius: .4rem; border: 1px solid v.$line; }
 body.page { display: block; }
+.filter-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; align-items: end; padding: 1rem; border: 1px solid v.$line; border-radius: .65rem; background: v.$paper; }
+.filter-bar label { font-size: .86rem; font-weight: 600; }
+.filter-bar .task-form__control { display: block; margin-top: .25rem; }
+.filter-check { align-self: center; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .6rem; margin-bottom: 1rem; }
+.stats > div { background: v.$paper; border: 1px solid v.$line; border-radius: .65rem; padding: .8rem; }
+.stats small { display: block; color: v.$muted; }
+.stats strong { font-size: 1.35rem; color: v.$accent; }
+.empty-state { background: v.$paper; border: 1px dashed v.$line; border-radius: .6rem; padding: 2rem; text-align: center; }
+.field-error { color: #b91c1c; display: block; font-size: .85rem; }
+.form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1rem; }
+.result-count { color: v.$muted; }
+.modal-backdrop { position: fixed; inset: 0; z-index: 4; display: flex; padding: 1rem; justify-content: center; align-items: center; background: #21352e80; }
+.modal { background: v.$paper; border-radius: .7rem; max-width: 36rem; width: 100%; padding: 1.5rem; }
+.modal__header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }

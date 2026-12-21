@@ -1,0 +1,1 @@
+<template><div class="empty-state"><h1>404 — Страница не найдена</h1><p>Проверьте адрес или вернитесь на доску.</p><RouterLink class="button" :to="{name:'home'}">На главную</RouterLink></div></template>

@@ -274,3 +274,13 @@ body.page { display: block; }
 .modal-backdrop { position: fixed; inset: 0; z-index: 4; display: flex; padding: 1rem; justify-content: center; align-items: center; background: #21352e80; }
 .modal { background: v.$paper; border-radius: .7rem; max-width: 36rem; width: 100%; padding: 1.5rem; }
 .modal__header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.button--quiet { background: transparent; border-color: #779487; color: v.$accent; }
+.button--quiet:hover { background: #e0eee7; }
+.detail-grid { display: grid; grid-template-columns: minmax(7rem, 1fr) 2fr; gap: .5rem 1rem; }
+.detail-grid dt { color: v.$muted; }
+.detail-grid dd { margin: 0; overflow-wrap: anywhere; }
+.comment-form { display: grid; gap: .6rem; }
+.comment-form .button { justify-self: start; }
+.comments { list-style: none; padding: 0; }
+.comments li { border-top: 1px solid v.$line; padding: .6rem 0; }
+.comments p { margin: .25rem 0; overflow-wrap: anywhere; }
